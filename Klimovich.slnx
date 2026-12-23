@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Klimovich.API/Klimovich.API.csproj" Id="6dde0744-a979-4485-903a-5bf5c8a8c120" />
+  <Project Path="Klimovich.Blazor/Klimovich.Blazor.csproj" Id="8ad4c51e-58b2-4b24-b021-6e792edd3155" />
+  <Project Path="Klimovich.Domain/Klimovich.Domain.csproj" Id="9d420bc4-cf70-4429-bb13-95efb4ae6f47" />
+  <Project Path="Klimovich.Tests/Klimovich.Tests.csproj" />
+  <Project Path="Klimovich/Klimovich.csproj" />
+</Solution>

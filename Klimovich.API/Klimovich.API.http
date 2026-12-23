@@ -1,0 +1,6 @@
+@Klimovich.API_HostAddress = http://localhost:5069
+
+GET {{Klimovich.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

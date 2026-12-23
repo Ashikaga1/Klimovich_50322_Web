@@ -1,0 +1,58 @@
+﻿@using Klimovich.Models
+@model SelectList
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h1>@ViewData["text"]</h1>
+
+<h2>Список</h2>
+<ol type="A">
+    @for (int i = 0; i < 5; i++)
+    {
+        <li>элемент @i списка</li>
+    }
+</ol>
+
+<hr />
+<h2>Форма</h2>
+
+<form role="form" method="post" asp-action="index">
+    <div class="row mb-3">
+        <div class="col-sm-10 offset-sm-2">
+            <select class="form-select" asp-items="Model" name="selDemo"></select>
+        </div>
+    </div>
+
+    <div class="row mb-3">
+        <label class="col-sm-2 col-form-label">Поле ввода</label>
+        <div class="col-sm-10">
+            <input type="text" class="form-control" name="inputField">
+        </div>
+    </div>
+
+    <div class="row mb-3">
+        <div class="col-sm-10 offset-sm-2">
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="checkField">
+                <label class="form-check-label">Флажок</label>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-3">
+        <div class="col-sm-10 offset-sm-2">
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="radioField" value="1">
+                <label class="form-check-label">Вариант 1</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="radioField" value="2">
+                <label class="form-check-label">Вариант 2</label>
+            </div>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Отправить</button>
+</form>
